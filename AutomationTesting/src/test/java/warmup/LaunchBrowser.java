@@ -70,7 +70,7 @@ public class LaunchBrowser {
 		
 	    WebElement buyelement = driver.findElement(By.xpath("//*[@id=\"root\"]/div/div[3]/div/div[1]/div[2]/div[8]/div[1]/div/div"));
 		buyelement.click();
-		//driver.quit();
+		driver.quit();
 
 	}
         }
