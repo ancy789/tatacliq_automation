@@ -1,0 +1,32 @@
+# Eclipse
+.metadata
+*.tmp
+*.bak
+*.swp
+*~.nib
+/bin/
+/tmp/
+/.history/
+
+# Eclipse project files (optional to ignore if you want them in repo)
+.settings/
+
+
+# Java
+*.class
+
+# Build folders
+/target/
+/out/
+
+/# Maven
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+
+# IntelliJ (in case someone uses it)
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
